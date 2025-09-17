@@ -1,0 +1,29 @@
+C:\Prathap\Working 2\MaxProfitProject\MaxProfitProject\bin\Debug\net8.0\MaxProfitProject.exe
+C:\Prathap\Working 2\MaxProfitProject\MaxProfitProject\bin\Debug\net8.0\MaxProfitProject.deps.json
+C:\Prathap\Working 2\MaxProfitProject\MaxProfitProject\bin\Debug\net8.0\MaxProfitProject.runtimeconfig.json
+C:\Prathap\Working 2\MaxProfitProject\MaxProfitProject\bin\Debug\net8.0\MaxProfitProject.dll
+C:\Prathap\Working 2\MaxProfitProject\MaxProfitProject\bin\Debug\net8.0\MaxProfitProject.pdb
+C:\Prathap\Working 2\MaxProfitProject\MaxProfitProject\obj\Debug\net8.0\MaxProfitProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Prathap\Working 2\MaxProfitProject\MaxProfitProject\obj\Debug\net8.0\MaxProfitProject.AssemblyInfoInputs.cache
+C:\Prathap\Working 2\MaxProfitProject\MaxProfitProject\obj\Debug\net8.0\MaxProfitProject.AssemblyInfo.cs
+C:\Prathap\Working 2\MaxProfitProject\MaxProfitProject\obj\Debug\net8.0\MaxProfitProject.csproj.CoreCompileInputs.cache
+C:\Prathap\Working 2\MaxProfitProject\MaxProfitProject\obj\Debug\net8.0\MaxProfitProject.dll
+C:\Prathap\Working 2\MaxProfitProject\MaxProfitProject\obj\Debug\net8.0\refint\MaxProfitProject.dll
+C:\Prathap\Working 2\MaxProfitProject\MaxProfitProject\obj\Debug\net8.0\MaxProfitProject.pdb
+C:\Prathap\Working 2\MaxProfitProject\MaxProfitProject\obj\Debug\net8.0\MaxProfitProject.genruntimeconfig.cache
+C:\Prathap\Working 2\MaxProfitProject\MaxProfitProject\obj\Debug\net8.0\ref\MaxProfitProject.dll
+C:\Prathap\Test\MaxProfit\MaxProfitProject\bin\Debug\net8.0\MaxProfitProject.exe
+C:\Prathap\Test\MaxProfit\MaxProfitProject\bin\Debug\net8.0\MaxProfitProject.deps.json
+C:\Prathap\Test\MaxProfit\MaxProfitProject\bin\Debug\net8.0\MaxProfitProject.runtimeconfig.json
+C:\Prathap\Test\MaxProfit\MaxProfitProject\bin\Debug\net8.0\MaxProfitProject.dll
+C:\Prathap\Test\MaxProfit\MaxProfitProject\bin\Debug\net8.0\MaxProfitProject.pdb
+C:\Prathap\Test\MaxProfit\MaxProfitProject\obj\Debug\net8.0\MaxProfitProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Prathap\Test\MaxProfit\MaxProfitProject\obj\Debug\net8.0\MaxProfitProject.AssemblyInfoInputs.cache
+C:\Prathap\Test\MaxProfit\MaxProfitProject\obj\Debug\net8.0\MaxProfitProject.AssemblyInfo.cs
+C:\Prathap\Test\MaxProfit\MaxProfitProject\obj\Debug\net8.0\MaxProfitProject.csproj.CoreCompileInputs.cache
+C:\Prathap\Test\MaxProfit\MaxProfitProject\obj\Debug\net8.0\MaxProfitProject.sourcelink.json
+C:\Prathap\Test\MaxProfit\MaxProfitProject\obj\Debug\net8.0\MaxProfitProject.dll
+C:\Prathap\Test\MaxProfit\MaxProfitProject\obj\Debug\net8.0\refint\MaxProfitProject.dll
+C:\Prathap\Test\MaxProfit\MaxProfitProject\obj\Debug\net8.0\MaxProfitProject.pdb
+C:\Prathap\Test\MaxProfit\MaxProfitProject\obj\Debug\net8.0\MaxProfitProject.genruntimeconfig.cache
+C:\Prathap\Test\MaxProfit\MaxProfitProject\obj\Debug\net8.0\ref\MaxProfitProject.dll
